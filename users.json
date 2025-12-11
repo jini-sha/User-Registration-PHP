@@ -1,22 +1,17 @@
 [
-    {
-        "name": "Jinisha ",
-        "email": "jinishashr7@gmail.com",
-        "password": "$2y$10$dh8tY6E4QWO4aQKIPZYdz.KiTLo60QsNT3fV\/7J3wEqa4SwID1jPO"
-    },
-    {
-        "name": "Mary Sunam",
-        "email": "mary@gmail.com",
-        "password": "$2y$10$Ae3EywxV8TVh.jgTGbpl4OBKumvr3LMUekpV3eI4qlvIjf9Td5YTe"
-    },
-    {
-        "name": "Atri Prajapati",
-        "email": "atri@gmail.com",
-        "password": "$2y$10$.J3TlA9x1Tka4RGkCe\/sI.bfWDF7uz1G54.buLF5eznulZZLE.K0W"
-    },
-    {
-        "name": "Atri Prajapati",
-        "email": "atri@gmail.com",
-        "password": "$2y$10$OjO.6ZbBIZWiOovSvdcNe.\/1z1iuiU.WJZStWPt5QNp9pJi8SfGYa"
-    }
+  {
+    "name": "Jinisha",
+    "email": "jinishashr7@gmail.com",
+    "password": "$2y$10$dh8tY6E4QWO4aQKIPZYdz.KiTLo60QsNT3fV/7J3wEqa4SwID1jPO"
+  },
+  {
+    "name": "Mary Sunam",
+    "email": "mary@gmail.com",
+    "password": "$2y$10$Ae3EywxV8TVh.jgTGbpl4OBKumvr3LMUekpV3eI4qlvIjf9Td5YTe"
+  },
+  {
+    "name": "Atri Prajapati",
+    "email": "atri@gmail.com",
+    "password": "$2y$10$.J3TlA9x1Tka4RGkCe/sI.bfWDF7uz1G54.buLF5eznulZZLE.K0W"
+  }
 ]
